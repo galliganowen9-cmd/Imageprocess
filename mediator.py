@@ -1,4 +1,5 @@
 import re
+import sys
 from pathlib import Path
 
 # ==========================================
@@ -10,7 +11,8 @@ BLADES = 6
 DIVISIONS = 600
 BYTES_PER_LED = 3
 
-INPUT_FILE = "image.h"
+#INPUT_FILE = "image.h"
+INPUT_FILE = sys.argv[1]
 
 # Each board controls two opposite blades
 BOARDS = [

@@ -8,7 +8,7 @@ import matplotlib.pyplot as plt
 matplotlib.use('Agg')
 
 NUM_LEDS = 129
-DIVISIONS = 300
+DIVISIONS = 600
 STRIPS = 6
 
 PHASE_OFFSET_DEG = 0.0
